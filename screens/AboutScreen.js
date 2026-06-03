@@ -33,7 +33,7 @@ export default function AboutScreen() {
   const NIM_USER = "0920240020";
 
   const BASE_URL =
-    "http://172.20.10.2:8080/api/mahasiswa";
+    "http://10.1.14.35:8080/api/mahasiswa";
 
   // Load data mahasiswa
   useEffect(() => {
@@ -91,7 +91,7 @@ export default function AboutScreen() {
 
     formData.append(
       "nama",
-      "M Farrel Ash-shieddieq Irsan"
+      "Gumelar A.R"
     );
 
     formData.append("foto", {
@@ -225,7 +225,7 @@ export default function AboutScreen() {
 
         <Text style={styles.nameText}>
           {mahasiswa?.namaMhs ||
-            "M Farrel Ash-shieddieq Irsan"}
+            "Gumelar A.R"}
         </Text>
 
         <Text style={styles.nimText}>
