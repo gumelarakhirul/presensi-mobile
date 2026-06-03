@@ -91,7 +91,7 @@ export default function AboutScreen() {
 
     formData.append(
       "nama",
-      "Gumelar A.R"
+      "M Farrel Ash-shieddieq Irsan"
     );
 
     formData.append("foto", {
@@ -225,7 +225,7 @@ export default function AboutScreen() {
 
         <Text style={styles.nameText}>
           {mahasiswa?.namaMhs ||
-            "Gumelar A.R"}
+            "M Farrel Ash-shieddieq Irsan"}
         </Text>
 
         <Text style={styles.nimText}>

@@ -4,8 +4,8 @@ export const AuthContext = createContext();
 
 export const AuthProvider = ({ children }) => {
   const [userData] = useState({
-    nim_mhs: "0920240027",
-    nama: "Gumelar A.R",
+    nim_mhs: "0920240020",
+    nama: "M Farrel Ash-shieddieq Irsan",
   });
 
   return (
