@@ -39,3 +39,16 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Local configuration and generated files
+Thumbs.db
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.local.env
+*.pfx
+npm-debug.log*
+coverage/
+.next/
